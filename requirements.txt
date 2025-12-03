@@ -1,0 +1,10 @@
+# Minimal requirements for the Patent Q&A RAG prototype
+# Run `pip install -r requirements.txt` to install; pin versions locally with `pip freeze > requirements.txt`.
+pymupdf
+easyocr
+Pillow
+langchain
+sentence-transformers
+qdrant-client
+numpy
+
